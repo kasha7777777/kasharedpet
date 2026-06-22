@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Помоги Снежному Барсику!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header__inner">
+    <a href="#" class="header__logo">
+      <img src="img/logo.png" alt="Логотип" />
+    </a>
+    
+<button class="burger-menu" id="burgerMenu">
+  <img src="img/menu.png" alt="Меню" class="burger-menu__icon burger-menu__icon--default" />
+</button>
+    
+    <nav class="header__nav">
+      <a href="#reviews" class="nav-btn t2">Отзывы</a>
+      <a href="#about" class="nav-btn t2">О проекте</a>
+      <a href="#support" class="nav-btn t2">Поддержка</a>
+      <a href="#contacts" class="nav-btn t2">Контакты</a>
+      <a href="#app" class="nav-btn t2">Приложение</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Мобильное меню (вынесено отдельно от header) -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__inner">
+    <a href="#reviews" class="mobile-menu__link">Отзывы</a>
+    <a href="#about" class="mobile-menu__link">О проекте</a>
+    <a href="#support" class="mobile-menu__link">Поддержка</a>
+    <a href="#contacts" class="mobile-menu__link">Контакты</a>
+    <a href="#app" class="mobile-menu__link">Приложение</a>
+  </div>
+</div>
+
+<!-- Затемнение фона -->
+<div class="mobile-menu__overlay" id="mobileMenuOverlay"></div>
+
+  <!-- BLOCK 1: HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <h1 class="hero__title h1">ПОМОГИ СНЕЖНОМУ БАРСИКУ!</h1>
+    <img src="img/cat.png" alt="Снежный барсик" class="hero__cat" />
+  </section>
+
+<!-- BLOCK 2: REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews__inner">
+    <h2 class="reviews__title h2">Отзывы от пользователей</h2>
+
+    <div class="slider" id="slider">
+
+      <!-- Карточка 1: общая информация -->
+      <div class="card card--info">
+        <div class="card__info-top">
+          <div class="card__rating-row">
+            <div class="card__rating-big h2">4.5</div>
+            <div class="card__rating-side">
+              <div class="card__stars stars-pink">
+                <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+                <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+                <img src="img/star.svg" alt="">
+              </div>
+              <div class="card__stats">
+                <span class="t2">5.2К Оценок</span>
+                <span class="t3-link">103 отзыва</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card__info-mid">
+          <div class="progress-row">
+            <div class="progress"><div class="progress__fill" style="width:80%"></div></div>
+            <span class="t2">5</span><img src="img/star.svg" alt="" class="mini-star star-pink">
+          </div>
+          <div class="progress-row">
+            <div class="progress"><div class="progress__fill" style="width:60%"></div></div>
+            <span class="t2">4</span><img src="img/star.svg" alt="" class="mini-star star-pink">
+          </div>
+          <div class="progress-row">
+            <div class="progress"><div class="progress__fill" style="width:40%"></div></div>
+            <span class="t2">3</span><img src="img/star.svg" alt="" class="mini-star star-pink">
+          </div>
+          <div class="progress-row">
+            <div class="progress"><div class="progress__fill" style="width:20%"></div></div>
+            <span class="t2">2</span><img src="img/star.svg" alt="" class="mini-star star-pink">
+          </div>
+          <div class="progress-row">
+            <div class="progress"><div class="progress__fill" style="width:10%"></div></div>
+            <span class="t2">1</span><img src="img/star.svg" alt="" class="mini-star star-pink">
+          </div>
+        </div>
+
+        <div class="card__info-bottom">
+          <button class="btn-primary">Написать свой отзыв</button>
+        </div>
+      </div>
+
+      <!-- Карточка 2: отзыв -->
+      <div class="card card--review">
+        <div class="review__head">
+          <img src="img/ava1.png" alt="" class="review__ava" />
+          <div class="review__user">
+            <span class="review__name">Grechka</span>
+            <span class="review__tag">@grechka07</span>
+          </div>
+        </div>
+        <div class="review__stars stars-pink">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt="">
+        </div>
+        <div class="review__body">
+          <div class="review__title">«Подписалась — и не жалею»</div>
+          <div class="review__text t2">Подписалась и не жалею! У меня очень загруженная работа, и РэдПэт стал моим способом переключиться. Кормлю питомца, читаю факты о редких зверях и знаю, что моя подписка реально помогает заповедникам. Плюс я втянула в игру двух подруг, теперь соревнуемся в лиге!</div>
+        </div>
+        <div class="review__actions">
+          <div class="review__action">
+            <img src="img/like.svg" alt=""><span class="t2">452</span>
+          </div>
+          <div class="review__action">
+            <img src="img/dislike.svg" alt=""><span class="t2">892</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="card card--review">
+        <div class="review__head">
+          <img src="img/ava2.png" alt="" class="review__ava" />
+          <div class="review__user">
+            <span class="review__name">Alexey_Petrov</span>
+            <span class="review__tag">@alexey_p83</span>
+          </div>
+        </div>
+        <div class="review__stars stars-pink">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt="">
+        </div>
+        <div class="review__body">
+          <div class="review__title">«Дочь в восторге, я тоже»</div>
+          <div class="review__text t2">Скачали ради дочери (8 лет), а втянулся сам! Теперь вместе выбираем, какому заповеднику помочь в этом месяце. Ребёнок узнаёт кучу фактов о животных, а я чувствую, что не просто так деньги трачу.</div>
+        </div>
+        <div class="review__actions">
+          <div class="review__action">
+            <img src="img/like.svg" alt=""><span class="t2">3847</span>
+          </div>
+          <div class="review__action">
+            <img src="img/dislike.svg" alt=""><span class="t2">654</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 4 -->
+      <div class="card card--review">
+        <div class="review__head">
+          <img src="img/ava3.png" alt="" class="review__ava" />
+          <div class="review__user">
+            <span class="review__name">NatureLover_99</span>
+            <span class="review__tag">@nature_lover99</span>
+          </div>
+        </div>
+        <div class="review__stars stars-pink">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt="">
+        </div>
+        <div class="review__body">
+          <div class="review__title">«Наконец-то благотворительность»</div>
+          <div class="review__text t2">Раньше донаты были чем-то серьёзным: надо выбрать фонд, проверить отчёты... А тут играешь, кормишь своего снежного барса и автоматически помогаешь. Гениально просто! Плюс факты интересные каждый день.</div>
+        </div>
+        <div class="review__actions">
+          <div class="review__action">
+            <img src="img/like.svg" alt=""><span class="t2">5203</span>
+          </div>
+          <div class="review__action">
+            <img src="img/dislike.svg" alt=""><span class="t2">1104</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 5 -->
+      <div class="card card--review">
+        <div class="review__head">
+          <img src="img/ava4.png" alt="" class="review__ava" />
+          <div class="review__user">
+            <span class="review__name">Misha_Smirnov</span>
+            <span class="review__tag">@misha_smirnov</span>
+          </div>
+        </div>
+        <div class="review__stars stars-pink">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt=""><img src="img/star.svg" alt="">
+          <img src="img/star.svg" alt="">
+        </div>
+        <div class="review__body">
+          <div class="review__title">Лучше, чем соцсети</div>
+          <div class="review__text t2">Честно, удалил Инстаграм, поставил РэдПэт. Вместо бесцельного скроллинга теперь кормлю виртуального тигра и читаю про амурских тигров в реальности. И знаю, что мои 350 рублей в месяц — это реальная помощь.</div>
+        </div>
+        <div class="review__actions">
+          <div class="review__action">
+            <img src="img/like.svg" alt=""><span class="t2">6128</span>
+          </div>
+          <div class="review__action">
+            <img src="img/dislike.svg" alt=""><span class="t2">943</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <!-- Ползунок -->
+    <div class="slider-track">
+      <div class="slider-thumb" id="sliderThumb"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCK 3: FAQ -->
+<section class="faq" id="about">
+  <div class="faq__inner">
+    <div class="faq__content">
+      <!-- Мини-блок слева 923×666 -->
+      <div class="faq__mini">
+        <h2 class="faq__title h2">Но... Как это работает???</h2>
+
+          <div class="faq-item">
+            <img src="img/1.png" alt="" class="faq-item__icon" />
+            <div class="faq-item__text t2">Узнай интересные факты о редких животных и выбери питомца, который тебе ближе по духу.</div>
+          </div>
+          <div class="faq-item">
+            <img src="img/2.png" alt="" class="faq-item__icon" />
+            <div class="faq-item__text t2">Заботься о нём каждый день — корми, лечи, играй. Чем активнее ты играешь, тем больше внутриигровой валюты получаешь.</div>
+          </div>
+          <div class="faq-item">
+            <img src="img/3.png" alt="" class="faq-item__icon" />
+            <div class="faq-item__text t2">Твои донаты и подписки конвертируются в реальную помощь заповедникам. Играй и спасай виды, не выходя из дома.</div>
+          </div>
+
+        <button class="btn-faq">все faq здесь</button>
+      </div>
+
+      <!-- Фото справа -->
+      <img src="img/racn.png" alt="Racn" class="faq__image" />
+    </div>
+  </div>
+</section>
+
+</section><!-- BLOCK 4: SUPPORT -->
+<section class="support" id="support">
+  <div class="support__inner">
+    <div class="support__header">
+      <h2 class="support__title h2">Поддержка!</h2>
+      <a href="#" class="support__link t3-link">Узнать больше &gt;</a>
+    </div>
+
+    <div class="support__cards">
+      <!-- Карточка 1 -->
+      <div class="support-card support-card--1">
+        <div class="support-card__header support-card__header--1">
+          <span class="support-card__level">1 уровень</span>
+        </div>
+        <div class="support-card__body">
+          <div class="support-card__item">
+            <img src="img/11.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Откройте доступ к эксклюзивным питомцам</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/12.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Получите 2x баллы за выполнение заданий</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/13.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Получите эксклюзивные предметы</div>
+          </div>
+        </div>
+        <div class="support-card__footer">
+          <span class="support-card__price">350</span>
+          <span class="support-card__price-unit">руб. / мес.</span>
+        </div>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div class="support-card support-card--1">
+        <div class="support-card__header support-card__header--2">
+          <span class="support-card__level">2 уровень</span>
+        </div>
+        <div class="support-card__body">
+          <div class="support-card__item">
+            <img src="img/21.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Откройте доступ к эксклюзивным питомцам</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/22.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Получите 2.5x баллы за выполнение заданий</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/23.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Получите эксклюзивные предметы и эффекты</div>
+          </div>
+        </div>
+        <div class="support-card__footer">
+          <span class="support-card__price">450</span>
+          <span class="support-card__price-unit">руб. / мес.</span>
+        </div>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="support-card support-card--1">
+        <div class="support-card__header support-card__header--3">
+          <span class="support-card__level">3 уровень</span>
+        </div>
+        <div class="support-card__body">
+          <div class="support-card__item">
+            <img src="img/31.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Откройте доступ к эксклюзивным питомцам</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/32.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Получите 3x баллы за выполнение заданий</div>
+          </div>
+          <div class="support-card__item">
+            <img src="img/33.png" alt="" class="support-card__number" />
+            <div class="support-card__text t2">Эксклюзивные вещи, эффекты, фоны и питомцы</div>
+          </div>
+        </div>
+        <div class="support-card__footer">
+          <span class="support-card__price">650</span>
+          <span class="support-card__price-unit">руб. / мес.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCK 5: CONTACTS -->
+<section class="contacts" id="contacts">
+  <!-- Фото кота — прижато к левому краю экрана -->
+  <img src="img/cat_contacts.png" alt="Кот" class="contacts__cat" />
+
+  <div class="contacts__inner">
+    <!-- Блок контактов — прижат к правому краю рабочей области -->
+    <div class="contacts__block">
+      <!-- Часть 1 -->
+      <div class="contacts__part1">
+        <h2 class="contacts__title">Наши контакты</h2>
+        <p class="contacts__text">Мы открыты к общению и сотрудничеству. Напишите нам, и мы ответим в течение 24 часов.</p>
+      </div>
+
+      <!-- Часть 2 -->
+      <div class="contacts__part2">
+        <div class="contacts__input-group">
+          <label class="contacts__label">Email</label>
+          <div class="contacts__input">
+            <span class="contacts__input-text">MailMail@gmail.com</span>
+          </div>
+        </div>
+        <div class="contacts__input-group">
+          <label class="contacts__label">Phone</label>
+          <div class="contacts__input">
+            <span class="contacts__input-text">+7(924)888-88-88</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Часть 3: Соцсети через grid -->
+      <div class="contacts__part3">
+        <h3 class="contacts__subtitle">Наши социальные сети</h3>
+        <div class="contacts__socials">
+          <a href="#" class="contacts__social-link">
+            <img src="img/vk1.png" alt="ВКонтакте" class="contacts__social-icon" data-hover="vk2.png" data-active="vk3.png" />
+            <span class="contacts__social-text">Вконтакте</span>
+          </a>
+          <a href="#" class="contacts__social-link">
+            <img src="img/dzen1.png" alt="Яндекс Дзен" class="contacts__social-icon" data-hover="dzen2.png" data-active="dzen3.png" />
+            <span class="contacts__social-text">Яндекс Дзен</span>
+          </a>
+          <a href="#" class="contacts__social-link">
+            <img src="img/max1.png" alt="MAX" class="contacts__social-icon" data-hover="max2.png" data-active="max3.png" />
+            <span class="contacts__social-text">MAX</span>
+          </a>
+          <a href="#" class="contacts__social-link">
+            <img src="img/ru1.png" alt="RuTube" class="contacts__social-icon" data-hover="ru2.png" data-active="ru3.png" />
+            <span class="contacts__social-text">RuTube</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCK 6: APP -->
+<section class="app" id="app">
+  <div class="app__inner">
+    <div class="app__bg"></div>
+
+    <!-- Контент: порядок в HTML снизу вверх (column-reverse) -->
+    <div class="app__content">
+      <div class="app__buttons">
+        <a href="#" class="app__btn">
+          <img src="img/ios.png" alt="" class="app__btn-icon" />
+          <span class="app__btn-text">Скачать в iOS</span>
+        </a>
+        <a href="#" class="app__btn">
+          <img src="img/play.png" alt="" class="app__btn-icon" />
+          <span class="app__btn-text">Скачать в Google</span>
+        </a>
+      </div>
+      <p class="app__text">Кормить питомца, узнавать редкие факты и помогать заповедникам — это очень просто. <strong>Начни прямо сейчас!!!</strong></p>
+      <h2 class="app__title">СТАНЬ ЧАСТЬЮ<br>ДОБРОЙ ИСТОРИИ</h2>
+    </div>
+
+    <img src="img/phone.png" alt="Приложение" class="app__phone" />
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="footer__text">© 2026 РэдПэт. Все права защищены.</p>
+</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
